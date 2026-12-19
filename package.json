@@ -1,0 +1,11 @@
+{
+  "name": "disputeproof-mcp",
+  "version": "1.0.0",
+  "description": "Zero-dependency MCP server for Zero-Refund-Permission Stripe & Shopify chargeback defense and Visa Compelling Evidence 3.0 (CE 3.0) payloads.",
+  "type": "module",
+  "main": "index.js",
+  "bin": { "disputeproof-mcp": "./index.js" },
+  "scripts": { "start": "node index.js" },
+  "license": "MIT",
+  "homepage": "https://disputeproof-coral.vercel.app"
+}
